@@ -1,6 +1,6 @@
 # Tabela de Produtos – E-commerce (HTML & CSS)
 
-Demo: 
+Demo: https://note-salaf.github.io/tabela-de-produtos/
 
 Projeto de estudo focado na construção de uma tabela de produtos para e-commerce, com visual moderno inspirado em dashboards e layouts comuns no Dribbble.
 
@@ -45,3 +45,4 @@ Projeto criado exclusivamente para **estudo e prática**, sem fins comerciais, c
 ---
 
 Desenvolvido para fins educacionais.
+
